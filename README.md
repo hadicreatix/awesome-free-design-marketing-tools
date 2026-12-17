@@ -68,6 +68,7 @@ A curated list of **genuinely free tools** for graphic designers, UI/UX designer
 - [Blender](https://www.blender.org) — Free open-source 3D creation suite.
 - [HandBrake](https://handbrake.fr) — Free video converter and compressor.
 - [Audacity](https://www.audacityteam.org) — Free audio recording and editing.
+- [SpokesX Free Video & Localization Calculators](https://www.spokesx.com/tools/multilingual-video-localization-calculator) — Free no-login browser tools for 8-market video script expansion, 9:16 safe zones, WebVTT/SRT captions, and ad ROAS.
 
 ## Productivity
 - [Notion](https://www.notion.so) — Notes, docs, and project boards in one workspace (free plan).
