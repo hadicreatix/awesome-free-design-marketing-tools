@@ -25,6 +25,7 @@ A curated list of **genuinely free tools** for graphic designers, UI/UX designer
 - [GIMP](https://www.gimp.org) — Free open-source raster editor for photo retouching.
 - [Krita](https://krita.org) — Free digital painting app loved by illustrators.
 - [remove.bg](https://www.remove.bg) — One-click background removal for product and portrait photos.
+- [SnapShrink](https://snapshrink-tools.pages.dev) — Browser-only image toolkit: compress, convert, resize, crop, watermark and strip EXIF/GPS without uploading.
 
 ## UI/UX Design
 - [Penpot](https://penpot.app) — Open-source design and prototyping tool, a free Figma alternative.
