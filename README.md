@@ -59,6 +59,7 @@ A curated list of **genuinely free tools** for graphic designers, UI/UX designer
 ## Social Media
 - [Meta Business Suite](https://business.facebook.com) — Schedule Facebook/Instagram posts and read insights, free from Meta.
 - [Buffer](https://buffer.com) — Simple scheduling for multiple social channels (free plan).
+- [Sofia](https://www.sofia-post.com/en) — Draft posts from your photos and schedule up to four posts per network each month for free.
 - [Later](https://later.com) — Visual Instagram-first planner with a free tier.
 - [CapCut](https://www.capcut.com) — Free video editor popular for Reels, Shorts, and TikTok.
 - [OBS Studio](https://obsproject.com) — Free open-source streaming and screen recording.
