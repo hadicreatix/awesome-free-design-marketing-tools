@@ -25,6 +25,7 @@ A curated list of **genuinely free tools** for graphic designers, UI/UX designer
 - [GIMP](https://www.gimp.org) — Free open-source raster editor for photo retouching.
 - [Krita](https://krita.org) — Free digital painting app loved by illustrators.
 - [remove.bg](https://www.remove.bg) — One-click background removal for product and portrait photos.
+- [LobbyClip Photo Layout](https://www.lobbyclip.com/) — Combine two photos into a free downloadable PNG board without an account; separate AI video generation is paid.
 
 ## UI/UX Design
 - [Penpot](https://penpot.app) — Open-source design and prototyping tool, a free Figma alternative.
